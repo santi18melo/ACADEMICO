@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrar Aprendiz</title>
+    <link rel="stylesheet" href="estilosForm.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Registro de Aprendiz</h2>
+        <form action="registroAprendiz.php" method="post" enctype="multipart/form-data">
+            <label>Nombre:</label>
+            <input type="text" name="nom_apr" required>
+
+            <label>Apellido:</label>
+            <input type="text" name="ape_apr" required>
+
+            <label>Tipo de documento:</label>
+            <select name="tdo_apr" required>
+                <option value="">Seleccione...</option>
+                <option value="CC">Cédula de ciudadanía</option>
+                <option value="TI">Tarjeta de identidad</option>
+                <option value="CE">Cédula de extranjería</option>
+            </select>
+
+            <label>Número de documento:</label>
+            <input type="text" name="ndo_apr" required>
+
+            <label>Teléfono:</label>
+            <input type="text" name="tel_apr">
+
+            <label>Foto (opcional):</label>
+            <input type="file" name="FOTO" accept="image/*">
+
+            <label>Ficha:</label>
+            <select name="id_fic" required>
+                <option value="">-- Seleccione una ficha --</option>
+                <option value="1">2964283 - ADSO</option>
+                <option value="2">2783672 - GESTIÓN CONTABLE</option>
+                <option value="3">2871831 - GESTIÓN ADMINISTRATIVA</option>
+                <option value="4">2964284 - ADSO</option>
+            </select>
+
+            <input type="submit" value="Registrar Aprendiz">
+        </form>
+    </div>
+</body>
+</html>

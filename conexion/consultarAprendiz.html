@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Consultar Aprendiz</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1e1f28, #3a3b4c);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+        .container {
+            background: rgba(255,255,255,0.95);
+            padding: 35px 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            text-align: center;
+            max-width: 400px;
+            width: 100%;
+        }
+        h1 {
+            color: #8e44ad;
+            margin-bottom: 30px;
+            font-size: 2rem;
+        }
+        input[type="text"] {
+            width: 60%;
+            padding: 10px;
+            margin: 15px 0;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 1rem;
+            transition: border 0.3s, box-shadow 0.3s;
+        }
+        input[type="text"]:focus {
+            border-color: #2980b9;
+            box-shadow: 0 0 8px rgba(41,128,185,0.3);
+            outline: none;
+        }
+        input[type="submit"] {
+            background: #2980b9;
+            color: #fff;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 10px;
+            font-size: 1rem;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            margin-top: 10px;
+        }
+        input[type="submit"]:hover {
+            background: #1abc9c;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        /* Estilo para enlaces tipo botón */
+        .btn-menu {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background: #8e44ad;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+        .btn-menu:hover {
+            background: #e67e22;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .separador {
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Consultar Aprendiz</h1>
+
+        <form action="registroConsultado.php" method="post">
+            <b>Ingrese el código del aprendiz a consultar:</b><br>
+            <input type="text" name="cod" required><br>
+            <input type="submit" value="Consultar Aprendiz">
+        </form>
+
+        <div class="separador"></div>
+
+        <!-- Botón reemplazado por enlace -->
+        <a href="MenuPrincipal.php" class="btn-menu">Ir al menú principal</a>
+    </div>
+</body>
+</html>

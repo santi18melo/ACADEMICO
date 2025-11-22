@@ -1,0 +1,94 @@
+/* Fondo general */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #121212; /* oscuro neutro */
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 60px 20px;
+    color: #fff;
+}
+
+/* Contenedor */
+.container {
+    max-width: 1200px;
+    width: 100%;
+    background: #1e1e30;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+}
+
+h2 {
+    text-align: center;
+    font-size: 2.8rem;
+    margin-bottom: 50px;
+    color: #f0a500;
+}
+
+/* Menú grid */
+.menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 25px;
+}
+
+.menu li {
+    display: flex;
+    justify-content: center;
+}
+
+/* Botones HTML (rojo) */
+.html {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 25px;
+    border-radius: 15px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-decoration: none;
+    background-color: #e74c3c; /* rojo */
+    color: #fff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.html:hover {
+    transform: translateY(-5px) scale(1.03);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+    filter: brightness(1.15);
+}
+
+/* Botones PHP (verde) */
+.php {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 25px;
+    border-radius: 15px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-decoration: none;
+    background-color: #27ae60; /* verde */
+    color: #fff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.php:hover {
+    transform: translateY(-5px) scale(1.03);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+    filter: brightness(1.15);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    h2 { font-size: 2rem; margin-bottom: 30px; }
+    .html, .php { padding: 18px; font-size: 1rem; }
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrar Instructor</title>
+    <link rel="stylesheet" href="estilosForm.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Registro de Instructor</h2>
+        <form action="registroInstructor.php" method="post">
+            <label>Nombre:</label>
+            <input type="text" name="nom_ins" required>
+
+            <label>Apellido:</label>
+            <input type="text" name="ape_ins" required>
+
+            <label>Correo:</label>
+            <input type="email" name="correo" required>
+
+            <label>Teléfono:</label>
+            <input type="text" name="telefono" maxlength="10" required>
+
+            <label>Área de Especialización:</label>
+            <input type="text" name="are_ins" required>
+
+            <label>Fecha de Contratación:</label>
+            <input type="date" name="fec_con" required>
+
+            <label>Tipo de Contrato:</label>
+            <input type="text" name="tip_con" required>
+
+            <label>Ciudad de Residencia:</label>
+            <input type="text" name="ciu_res" required>
+
+            <input type="submit" value="Registrar Instructor">
+        </form>
+    </div>
+</body>
+</html>
